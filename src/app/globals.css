@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-syne), system-ui, sans-serif;
+  --font-sans: var(--font-jakarta), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), monospace;
+  --color-obsidian: #070709;
+  --color-charcoal: #0f1014;
+  --color-slate-surface: #161820;
+  --color-saffron: #ff5a1f;
+  --color-amber-gold: #f59e0b;
+  --color-brand-crimson: #d92027;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-obsidian: #070709;
+  --bg-charcoal: #0f1014;
+  --accent-orange: #ff5a1f;
+  --accent-gold: #f59e0b;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+html {
+  background-color: #070709;
+  color: #f8fafc;
+  scroll-padding-top: 5.5rem;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #070709;
+  color: #f8fafc;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: rgba(255, 90, 31, 0.35);
+  color: #ffffff;
+}
+
+/* Subtle studio ambient grain overlay */
+.studio-grain {
+  background-image: radial-gradient(
+      rgba(255, 255, 255, 0.04) 1px,
+      transparent 0
+    );
+  background-size: 24px 24px;
+}
+
+/* Glassmorphic surface utility */
+.glass-panel {
+  background: linear-gradient(
+    145deg,
+    rgba(22, 24, 32, 0.78),
+    rgba(12, 13, 18, 0.88)
+  );
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-hover {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease,
+    transform 0.3s ease;
+}
+
+.glass-panel-hover:hover {
+  border-color: rgba(255, 122, 47, 0.36);
+  box-shadow: 0 20px 50px -15px rgba(255, 90, 31, 0.16),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+/* Warm headline text gradient */
+.text-gradient-fire {
+  background: linear-gradient(120deg, #ffffff 10%, #ffb347 52%, #ff5a1f 95%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232530;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ff5a1f;
+}
